@@ -11,8 +11,8 @@
         <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-        <link rel="stylesheet" href="AboutUs_Style.css">
-        <link rel="stylesheet" href="Index_Style.css">
+        <link rel="stylesheet" href="./CSS Files/AboutUs_Style.css">
+        <link rel="stylesheet" href="./CSS Files/Index_Style.css">
 
         <!-- ===== FontAwesome for icons ===== -->
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
@@ -563,7 +563,7 @@
 
 
 
-        <script src="AboutUs_Script.js"></script>
+        <script src="./JS Files/AboutUs_Script.js"></script>
         
     </body>
 </html>
