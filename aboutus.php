@@ -12,7 +12,7 @@
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
         <link rel="stylesheet" href="./CSS Files/AboutUs_Style.css">
-        <link rel="stylesheet" href="./CSS Files/Index_Style.css">
+        <link rel="stylesheet" href="./CSS Files/style.css">
 
         <!-- ===== FontAwesome for icons ===== -->
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
